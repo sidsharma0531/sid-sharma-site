@@ -336,7 +336,7 @@ export const experience = {
       stats: [
         { value: "5,100+", unit: "lbs", label: "of food rescued" },
         { value: "15", unit: "branches", label: "across 7 states, Canada, and the UAE" },
-        { value: "30+", unit: "partners", label: "grocers and community orgs" },
+        { value: "40+", unit: "partners", label: "grocers and community orgs" },
       ],
       bullets: [
         "Partners include Whole Foods, Trader Joe's, and ethnic grocers",

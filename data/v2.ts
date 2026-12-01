@@ -231,7 +231,7 @@ export const projects: Project[] = [
     proofs: [
       { value: "5,100+ lbs", label: "of food rescued", note: "Whole organization" },
       { value: "15 branches", label: "in 7 states, Canada, and the UAE" },
-      { value: "30+", label: "grocer and community partners" },
+      { value: "40+", label: "grocer and community partners" },
     ],
     links: [
       { label: "Website", href: links.waste2taste },
@@ -471,7 +471,7 @@ export const caseStudies: Record<ProjectSlug, CaseStudy> = {
     glance: [
       { value: "5,100+ lbs", label: "of food rescued", note: "Whole organization" },
       { value: "15", label: "branches in 7 states, Canada, and the UAE" },
-      { value: "30+", label: "grocer and community partners" },
+      { value: "40+", label: "grocer and community partners" },
       { value: "NFRA", label: "member, National Food Recovery Association" },
     ],
     sections: [
