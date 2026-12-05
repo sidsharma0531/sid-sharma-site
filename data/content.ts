@@ -14,7 +14,7 @@
 /* ---------- Types ---------- */
 
 export type Tone = "tomato" | "butter" | "leaf";
-export type DoodleName = "carrot" | "tomato" | "bread" | "whisk";
+export type DoodleName = "carrot" | "tomato" | "bread" | "whisk" | "handHeart";
 
 /**
  * wide: show the whole photo as a wide polaroid instead of a square crop (for group shots).
@@ -488,7 +488,7 @@ export const experience = {
       org: "7 Houston hunger-relief orgs",
       type: "Volunteering",
       dates: "4 years",
-      mark: { doodle: "tomato", tone: "tomato" },
+      mark: { doodle: "handHeart", tone: "leaf" },
       summary: "Sort, pack, and distribute food. What I saw here inspired RescueLog.",
       logos: [
         { name: "Second Servings", href: "https://secondservingshouston.org", logo: "second-servings.jpg" },
@@ -512,12 +512,13 @@ export const recognition = {
   showFirst: 5,
   categories: [
     {
-      name: "Entrepreneurship & Impact",
+      name: "Community",
       tone: "tomato",
       awards: [
         {
           id: "anthem",
           name: "Anthem Community Voice Award",
+          href: "https://www.anthemawards.com/winners/list/entry/waste2taste-waste2taste-737398/",
           issuer: "The Anthem Awards",
           year: "2026",
           context: "Young Leader in Humanitarian Action & Services · 2,500+ entries",
@@ -526,6 +527,7 @@ export const recognition = {
         {
           id: "points-of-light",
           name: "Daily Point of Light Award",
+          href: "https://www.pointsoflight.org/daily-point-of-light/meet-the-teen-turning-rejected-groceries-into-real-meals/",
           issuer: "Points of Light",
           year: "2026",
           context: "For service work with Waste2Taste",
