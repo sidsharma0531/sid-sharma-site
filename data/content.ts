@@ -525,10 +525,10 @@ export const recognition = {
         },
         {
           id: "points-of-light",
-          name: "Daily Point of Light Award",
+          name: "Point of Light Award",
           href: "https://www.pointsoflight.org/daily-point-of-light/meet-the-teen-turning-rejected-groceries-into-real-meals/",
           issuer: "Points of Light",
-          context: "For service work with Waste2Taste",
+          context: "George H.W. Bush Foundation",
           logo: "points-of-light-mark.svg",
         },
         {

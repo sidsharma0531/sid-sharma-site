@@ -591,9 +591,9 @@ export const caseStudies: Record<ProjectSlug, CaseStudy> = {
           {
             kind: "list",
             items: [
-              "**Daily Point of Light Award**, Points of Light, 2026, for service work with Waste2Taste.",
-              "**Anthem Community Voice Award**, Young Leader in Humanitarian Action & Services, 2026, from 2,500+ entries.",
-              "**Young Achiever Award, Runner-Up**, Disha USA, 2026, for Social Impact and Community Service.",
+              "**Point of Light Award**, Points of Light, George H.W. Bush Foundation.",
+              "**Anthem Community Voice Award**, Young Leader in Humanitarian Action & Services, from 2,500+ entries.",
+              "**Young Achiever Award, Runner-Up**, Disha USA, for Social Impact and Community Service.",
               "**Featured on KPRC 2 Houston** (NBC), Aug 29, 2026, and on the **Simple Acts, Big Impact** podcast, Sep 16, 2026.",
             ],
           },
@@ -789,7 +789,7 @@ export const awards: { name: string; tone: ProjectTone; awards: V2Award[] }[] = 
         ...v1Award("anthem"),
         description: "Young Leader in Humanitarian Action & Services, from 2,500+ entries.",
       },
-      { ...v1Award("points-of-light"), description: "For service work with Waste2Taste." },
+      { ...v1Award("points-of-light"), description: "George H.W. Bush Foundation." },
       {
         ...v1Award("literary-titan"),
         description: "For Still Good: A Cookbook for Forgotten Food.",
