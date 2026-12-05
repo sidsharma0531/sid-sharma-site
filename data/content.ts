@@ -332,7 +332,7 @@ export const experience = {
       location: "15 branches across 7 states, Canada, and the UAE",
       mark: { logo: "waste2taste.png", fit: "cover", doodle: "tomato", tone: "tomato" },
       summary:
-        "Founded a nonprofit that recovers near-expired food from local grocers and cooks it into meals that safely repurpose it, distributed to people experiencing homelessness.",
+        "Founded a nonprofit that recovers near-expired food from local grocers and cooks it into meals that safely repurpose it, distributed to people in need through homeless shelters and community organizations.",
       stats: [
         { value: "5,100+", unit: "lbs", label: "of food rescued" },
         { value: "15", unit: "branches", label: "across 7 states, Canada, and the UAE" },
