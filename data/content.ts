@@ -14,7 +14,7 @@
 /* ---------- Types ---------- */
 
 export type Tone = "tomato" | "butter" | "leaf";
-export type DoodleName = "carrot" | "tomato" | "bread" | "whisk" | "handHeart";
+export type DoodleName = "carrot" | "tomato" | "bread" | "whisk" | "handHeart" | "book";
 
 /**
  * wide: show the whole photo as a wide polaroid instead of a square crop (for group shots).
@@ -398,7 +398,7 @@ export const experience = {
       org: "Still Good: A Cookbook for Forgotten Food",
       orgHref: "https://waste-2-taste.org/cookbook.html",
       type: "Self-published book",
-      mark: { doodle: "bread", tone: "butter" },
+      mark: { doodle: "book", tone: "butter" },
       summary: "Published a cookbook of recipes that use expiring food, built from my Waste2Taste work.",
       stats: [
         // Each opens its Amazon screenshot, the same ones waste-2-taste.org/cookbook.html shows.
