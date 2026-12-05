@@ -452,8 +452,12 @@ export const experience = {
       orgHref: "https://www.uh.edu",
       type: "Department of Economics",
       mark: { logo: "uh.svg", initials: "UH", tone: "tomato" },
-      summary:
-        "Translated the Congressional Budget Office's potential-GDP model from EViews to Python, built a custom forecasting framework, and published the model online with explanations for use in UH undergraduate courses.",
+      summary: "Rebuilt the Congressional Budget Office's potential-GDP model in Python.",
+      bullets: [
+        "Translated the model from EViews to Python",
+        "Built a custom forecasting framework on top of it",
+        "Published it online with explanations for UH undergraduate courses",
+      ],
     },
     {
       id: "remax",
@@ -477,7 +481,7 @@ export const experience = {
       bullets: [
         "District Champion and **2x** State Qualifier",
         "NSDA Student of Premier Distinction",
-        "Attended the **3-week** NSD summer camp",
+        "Attended **3-week** NSD summer camp",
         "Coached **15** novices to place at tournaments",
         "Ran the yearly school tournament with **400+** attendees",
       ],
