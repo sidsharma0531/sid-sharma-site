@@ -510,7 +510,7 @@ export const experience = {
 /* ---------- Recognition ---------- */
 
 export const recognition = {
-  kicker: "what I've won",
+  kicker: "honors & awards",
   title: "Recognition",
   // Awards shown per category before the "See X more" toggle appears.
   showFirst: 5,
@@ -589,7 +589,7 @@ export const recognition = {
 
 // Leave the list empty to hide the Press section and its nav icon.
 export const press = {
-  kicker: "in the news",
+  kicker: "stories about the work",
   title: "Press",
   items: [
     {
