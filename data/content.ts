@@ -149,7 +149,7 @@ export const nav: NavItem[] = [
 
 export const hero = {
   name: "Sid Sharma",
-  line: "Hi, I'm Sid Sharma, an app developer, food security advocate, and bestselling author working on practical fixes for food waste and hunger through economics and technology.",
+  line: "Hi, I'm Sid Sharma, an app developer, food security advocate, and bestselling author working on practical fixes for food waste and hunger through business and technology.",
   // Phrases in the line that open a photo when clicked. One whose file isn't in /public/photos stays
   // plain text.
   linePhotos: [
