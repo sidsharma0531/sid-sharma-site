@@ -15,7 +15,7 @@ import { isLink, isPlaceholder } from "@/lib/text";
 
 export default function Experience() {
   return (
-    <section id="experience" className="container-page py-12 sm:py-28">
+    <section id="experience" className="container-page py-12 sm:py-20">
       <SectionHeading kicker={experience.kicker} title={experience.title} />
 
       <div className="space-y-8 sm:space-y-10">
