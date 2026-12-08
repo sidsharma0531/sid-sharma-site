@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Caveat, Fraunces, Inter } from "next/font/google";
 import { hero, site } from "@/data/content";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -55,7 +56,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     // data-scroll-behavior keeps in-page anchors smooth but lets route changes (in /v2) jump to the top.
     <html lang="en" data-scroll-behavior="smooth" className={`${fraunces.variable} ${inter.variable} ${caveat.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
