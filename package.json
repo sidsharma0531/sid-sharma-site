@@ -9,6 +9,7 @@
     "photos": "node scripts/photos.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "image-size": "^2.0.4",
     "next": "^16.4.3",
     "react": "^19.3.1",
