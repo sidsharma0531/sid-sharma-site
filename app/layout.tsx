@@ -55,6 +55,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     // data-scroll-behavior keeps in-page anchors smooth but lets route changes (in /v2) jump to the top.
     <html lang="en" data-scroll-behavior="smooth" className={`${fraunces.variable} ${inter.variable} ${caveat.variable}`}>
+      <head>
+        {/* The Google tag for the site's Tag Manager container, exactly as GTM's "Install manually"
+            gives it: at the top of <head>, once per page. Every route renders through this layout. */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T4W8Q624" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
