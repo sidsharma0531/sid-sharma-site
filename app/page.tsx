@@ -6,7 +6,6 @@ import Nav from "@/components/Nav";
 import Press from "@/components/Press";
 import Recognition from "@/components/Recognition";
 import RevealObserver from "@/components/RevealObserver";
-import SectionBreak from "@/components/ui/SectionBreak";
 import { nav, press, site } from "@/data/content";
 
 export default function Home() {
@@ -20,9 +19,7 @@ export default function Home() {
         <Hero />
         <LogoWall />
         <Experience />
-        {press.items.length > 0 ? <SectionBreak icon="tomato" /> : null}
         <Press />
-        <SectionBreak icon="carrot" />
         <Recognition />
       </main>
       <Footer />
