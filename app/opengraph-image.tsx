@@ -124,7 +124,8 @@ export default async function OpengraphImage() {
               columnGap: 10,
               rowGap: 8,
               marginTop: 34,
-              fontSize: 36,
+              // 34px fits "Hi, I'm Sid Sharma, a social entrepreneur," on the first row.
+              fontSize: 34,
               lineHeight: 1.3,
               color: "rgba(34,28,24,0.8)",
             }}

@@ -21,7 +21,9 @@ export default function Hero() {
           <span className="text-tomato">.</span>
         </h1>
 
-        <p className="mx-auto mt-5 max-w-[30ch] text-center text-xl leading-snug text-ink/80 [grid-area:line] sm:mt-7 sm:text-2xl sm:leading-snug md:mx-0 md:text-left">
+        {/* From md up the line is a little wider, so the first role shares the top row with the greeting
+            and the roles read as a sentence rather than a list. */}
+        <p className="mx-auto mt-5 max-w-[30ch] text-center text-xl leading-snug text-ink/80 [grid-area:line] sm:mt-7 sm:text-2xl sm:leading-snug md:mx-0 md:max-w-[34ch] md:text-left md:text-pretty">
           <HeroLine />
         </p>
 
