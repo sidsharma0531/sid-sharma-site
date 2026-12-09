@@ -185,10 +185,10 @@ export const hero = {
   // Cropped from photo-05.jpg for now.
   photo: { src: "photo-hero.jpg", alt: "Sid Sharma" } as Photo,
   // Stacked behind the main photo, taking turns in front. One whose file is missing is left out.
-  // The pantry and Trader Joe's photos are cropped from photo-06 and photo-01, centered on Sid's face.
+  // The Trader Joe's photo is cropped from photo-01, centered on Sid's face. Sid took the pantry
+  // photo (photo-hero-pantry) out of the turns, so don't add it back.
   morePhotos: [
     { src: "photo-hero-field.jpg", alt: "Sid Sharma smiling and holding a small microphone outdoors" },
-    { src: "photo-hero-pantry.jpg", alt: "Sid Sharma in the Fort Bend Family Promise pantry" },
     { src: "photo-hero-trader-joes.jpg", alt: "Sid Sharma at Trader Joe's, picking up a Waste2Taste donation" },
   ] as Photo[],
 };
