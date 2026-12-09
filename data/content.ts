@@ -198,6 +198,12 @@ export const hero = {
 const W2T_PARTNERS = "https://waste-2-taste.org/partners.html";
 const NYT_PROOF =
   "https://www.nytimes.com/2026/07/29/learning/on-national-parks-and-brainrot-the-winners-of-week-6-of-our-summer-reading-contest.html";
+// The award pages Recognition links to, so an award's logo opens the same page as its entry.
+const ANTHEM_ENTRY = "https://www.anthemawards.com/winners/list/entry/waste2taste-waste2taste-737398/";
+const POINT_OF_LIGHT_STORY =
+  "https://www.pointsoflight.org/daily-point-of-light/meet-the-teen-turning-rejected-groceries-into-real-meals/";
+// The UH logo and the research entry open the economics department, where the role is.
+const UH_ECONOMICS = "https://www.uh.edu/class/economics/";
 
 // Real working relationships, press, and the organizations behind your awards, mixed so no two
 // of a kind sit together. A logo links when there's a page that proves the connection.
@@ -212,16 +218,16 @@ export const logoWall = {
     { name: "Trader Joe's", href: W2T_PARTNERS, logo: "trader-joes.png" },
     { name: "The New York Times", href: NYT_PROOF, logo: "nyt-wordmark.svg" },
     { name: "Whole Foods Market", href: W2T_PARTNERS, logo: "whole-foods.png" },
-    { name: "Points of Light", logo: "points-of-light.svg" },
+    { name: "Points of Light", href: POINT_OF_LIGHT_STORY, logo: "points-of-light.svg" },
     { name: "H-E-B", href: W2T_PARTNERS, logo: "heb.svg" },
     {
       name: "Simple Acts, Big Impact",
       href: "https://podcasts.apple.com/us/podcast/food-waste-to-food-recovery-sids-waste2taste-story/id1641520893?i=1000790005401",
       logo: "simple-acts-big-impact.jpg",
     },
-    { name: "Anthem Awards", logo: "anthem-awards.svg" },
+    { name: "Anthem Awards", href: ANTHEM_ENTRY, logo: "anthem-awards.svg" },
     { name: "Second Servings", logo: "second-servings.jpg" },
-    { name: "University of Houston", href: "https://www.uh.edu", logo: "uh.svg" },
+    { name: "University of Houston", href: UH_ECONOMICS, logo: "uh.svg" },
     { name: "National Speech & Debate Association", logo: "nsda.png" },
     { name: "Second Mile Mission Center", logo: "second-mile.png" },
     { name: "RE/MAX Commercial", href: "https://www.remaxcommercial.com", logo: "remax-commercial.png" },
@@ -449,7 +455,7 @@ export const experience = {
       id: "uh-research",
       role: "Quantitative Research Assistant",
       org: "University of Houston",
-      orgHref: "https://www.uh.edu",
+      orgHref: UH_ECONOMICS,
       type: "Department of Economics",
       mark: { logo: "uh.svg", initials: "UH", tone: "tomato" },
       summary: "Rebuilt the Congressional Budget Office's potential-GDP model in Python.",
@@ -522,7 +528,7 @@ export const recognition = {
         {
           id: "anthem",
           name: "Anthem Community Voice Award",
-          href: "https://www.anthemawards.com/winners/list/entry/waste2taste-waste2taste-737398/",
+          href: ANTHEM_ENTRY,
           issuer: "The Anthem Awards",
           context: "Young Leader in Humanitarian Action & Services · 2,500+ entries",
           logo: "anthem.png",
@@ -530,7 +536,7 @@ export const recognition = {
         {
           id: "points-of-light",
           name: "Point of Light Award",
-          href: "https://www.pointsoflight.org/daily-point-of-light/meet-the-teen-turning-rejected-groceries-into-real-meals/",
+          href: POINT_OF_LIGHT_STORY,
           issuer: "Points of Light",
           context: "George H.W. Bush Foundation",
           logo: "points-of-light-mark.svg",
