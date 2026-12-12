@@ -17,7 +17,7 @@ export default function HeroLine() {
     const at = rest.indexOf(phrase);
     const [found] = resolvePhotos([photo], { onlyExisting: true });
     if (at === -1 || !found) continue;
-    // Below md the word just before a phrase stays with it ("a social entrepreneur"), so a centered
+    // Below md the word just before a phrase stays with it ("a logistics developer"), so a centered
     // line on a phone never ends on a lone "a".
     const before = rest.slice(0, at);
     const lead = before.match(/\p{L}+\s+$/u)?.[0] ?? "";

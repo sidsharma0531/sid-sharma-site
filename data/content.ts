@@ -149,12 +149,12 @@ export const nav: NavItem[] = [
 
 export const hero = {
   name: "Sid Sharma",
-  line: "Hi, I'm Sid Sharma, a social entrepreneur, food rescue advocate, and bestselling author working to combat food waste and hunger through business and technology.",
+  line: "Hi, I'm Sid Sharma, a logistics developer, food rescue advocate, and bestselling author working to combat food waste and hunger through business and technology.",
   // Phrases in the line that open a photo when clicked. One whose file isn't in /public/photos stays
   // plain text.
   linePhotos: [
     {
-      phrase: "social entrepreneur",
+      phrase: "logistics developer",
       tone: "leaf",
       // Rendered from the RescueLog card's own phone mockup on this page.
       photo: {
